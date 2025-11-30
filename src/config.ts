@@ -21,7 +21,7 @@ export const config = {
       position: "Full Stack Developer",
       company: "YouCode",
       period: "2025 - Present",
-      location: "",
+      location: "SAFI",
       description:
         "Developing modern, responsive full stack web applications with focus on user experience and performance.",
       responsibilities: [
@@ -43,7 +43,7 @@ export const config = {
       position: "Mobile Developer",
       company: "ISTA NTIC",
       period: "2023 - 2025",
-      location: "",
+      location: "SAFI",
       description: "Developed and maintained Mobile applications.",
       responsibilities: [
         "Developed and maintained Mobile applications using Kotlin and Flutter",
@@ -57,38 +57,31 @@ export const config = {
   projects: [
     {
       id: 1,
-      title: "AI-Powered Code Review Assistant",
-      category: "Full Stack",
-      technologies: "Python, TensorFlow, React, FastAPI, PostgreSQL, Docker",
+      title: "Rise Zone Fitness",
+      category: "Mobile",
+      technologies: "Kotlin, Xml, Firebase",
       image: "/images/project-1.webp",
     },
     {
       id: 2,
-      title: "Real-time Collaborative Whiteboard",
-      category: "Full Stack",
-      technologies: "TypeScript, WebRTC, Socket.io, Canvas API, Node.js, Redis",
+      title: "Luma Nime App",
+      category: "Mobile",
+      technologies: "Flutter, Dart, Firebase",
       image: "/images/project-2.webp",
     },
     {
       id: 3,
-      title: "Blockchain Voting System",
+      title: "EternalsSummoners",
       category: "Full Stack",
-      technologies: "Solidity, Web3.js, React, Ethereum, IPFS, MetaMask",
+      technologies: "Html/Css, TailwindCSS, JavaScript",
       image: "/images/project-3.webp",
     },
     {
       id: 4,
-      title: "Cloud Infrastructure Dashboard",
+      title: "WorkSphere-VirtualWorkspace",
       category: "Full Stack",
-      technologies: "Go, Kubernetes, Grafana, Prometheus, Terraform, React",
+      technologies: "Html/Css, TailwindCSS, JavaScript",
       image: "/images/project-4.webp",
-    },
-    {
-      id: 5,
-      title: "Neural Network Visualizer",
-      category: "Full Stack",
-      technologies: "Python, TensorFlow.js, D3.js, Next.js, WebGL, TypeScript",
-      image: "/images/project-5.webp",
     },
   ],
   contact: {
